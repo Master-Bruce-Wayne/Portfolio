@@ -1,0 +1,72 @@
+/* Shared highlights and hand lettering */
+:root {
+  --blue:#2145e5;
+  --lemon:#ffdf68;
+  --hand:'Permanent Marker',cursive;
+}
+.ink {
+  display:inline-block;
+  font:400 .9em/1 var(--hand);
+  text-transform:none;
+  letter-spacing:-.04em;
+  transform:rotate(-6deg);
+  color:var(--blue);
+}
+.brush {
+  position:relative;
+  isolation:isolate;
+  display:inline-block;
+  padding-inline:.11em;
+  color:#0d1633;
+  font-weight:800;
+  white-space:nowrap;
+}
+.brush:before {
+  content:'';
+  position:absolute;
+  z-index:-1;
+  inset:11% -.04em 3%;
+  transform:rotate(-1.5deg);
+  background:var(--lemon);
+  clip-path:polygon(2% 8%,77% 0,99% 6%,98% 26%,100% 34%,98% 91%,88% 88%,82% 93%,1% 100%,2% 76%,0 65%);
+}
+.hero-copy .brush {
+  font:400 1.1em/1 var(--hand);
+  letter-spacing:-.03em;
+  rotate:-3deg;
+}
+.hero-copy .brush:before {inset:12% -.02em -5%}
+.hero-copy p span {position:relative;left:.04em}
+.hero-copy p {line-height:1.13}
+header,.bottom {font-weight:750}
+nav {gap:clamp(20px,2.65vw,62px)}
+#selected-title {gap:.14em;font-size:min(6.15vw,10svh)}
+#selected-title svg {margin-left:.05em}
+.story h3 {transform:skew(-5deg);transform-origin:bottom left;letter-spacing:-.016em}
+.story p {letter-spacing:-.012em;font-weight:540;line-height:1.48}
+.contest .brush:before {background:#fff5d8}
+.tech {letter-spacing:.005em}
+.bio h2 {font-size:min(6.75vw,144px)}
+.bio h2 .ink {font-size:1.04em}
+.bio h2 svg {bottom:-.2em;left:-2%;width:103%}
+.bio .index-link {color:#183bcf;letter-spacing:inherit;text-decoration:underline;text-underline-offset:.13em}
+.bio p {font-weight:500;line-height:1.5}
+.ratings h3 {font-weight:800}
+.profiles a strong {color:var(--blue)}
+.profiles a:hover strong {color:#d83c04}
+footer h2 {font-size:min(16.5vw,30svh);padding:.12em 0 .16em;line-height:1.15}
+footer .ink {color:#fffbed;text-shadow:.015em .025em #173ed6;margin-left:-.08em}
+footer h2 span {color:var(--orange)}
+@media(max-width:760px),(max-aspect-ratio:4/5){
+  nav {gap:0}
+  #selected-title {font-size:min(8.65vw,7svh)}
+  .bio h2 {font-size:13.1vw}
+  footer h2 {font-size:19vw}
+}
+@media (min-width:761px) and (min-aspect-ratio:4/5) and (max-aspect-ratio:1/1) {
+  #selected-title {font-size:8.4vw}
+}
+@media (max-height:620px) and (orientation:landscape) {
+  .story p {line-height:1.25}
+  #selected-title {font-size:10svh}
+}

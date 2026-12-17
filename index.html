@@ -1,13 +1,221 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>portfolio-1</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sujal Agarwal — Systems that scale</title>
+  <meta name="description" content="Sujal Agarwal builds fast search engines and live programming platforms. Explore Indexra, Code-It-Up and his work at NIT Durgapur.">
+  <link rel="icon" href="/monogram.svg">
+  <link rel="preload" href="/astronaut.webp" as="image">
+  <script type="module" src="/main.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12H21M12 3l9 9-9 9" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="spark" viewBox="0 0 40 40"><path d="M20 0C22 16 24 18 40 20C24 22 22 24 20 40C18 24 16 22 0 20C16 18 18 16 20 0" fill="currentColor"/></symbol>
+  </svg>
+  <main>
+    <div id="home">
+      <div id="work" class="jump"></div>
+      <div id="code" class="jump"></div>
+      <div class="stage">
+      <div class="hero">
+        <div class="sky"></div>
+        <header>
+          <a href="#home" aria-label="Home" class="brand"><img src="/monogram.svg" alt="" width="168" height="140"></a>
+          <nav id="nav"><a href="#work">Work</a><a href="#about">About</a><a href="#milestones">Achievements</a><a href="#contact">Contact</a></nav>
+          <a class="pill" href="/Sujal-Agarwal.pdf" target="_blank" rel="noopener">Résumé <svg><use href="#arrow"/></svg></a>
+          <button class="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><i></i><i></i></button>
+        </header>
+        <h1>Sujal Agarwal</h1>
+        <div class="orbit" aria-hidden="true">
+          <svg viewBox="0 0 1000 260" preserveAspectRatio="none"><ellipse cx="500" cy="130" rx="498" ry="126" fill="none" stroke="white" stroke-opacity=".85" vector-effect="non-scaling-stroke"/></svg>
+          <b></b>
+        </div>
+        <div class="lights" aria-hidden="true">
+          <svg><use href="#spark"/></svg><svg><use href="#spark"/></svg><svg><use href="#spark"/></svg>
+        </div>
+        <div class="pilot"><div class="drift"><img src="/astronaut.webp" fetchpriority="high" alt="" width="1254" height="1254"></div></div>
+        <div class="hero-copy"><p>I build systems<br>that <em class="brush">scale</em><span>.</span></p>
+          <a href="#work" class="explore">Scroll to explore <span><svg><use href="#arrow"/></svg></span></a>
+        </div>
+      </div>
+      <section class="projects" aria-labelledby="selected-title">
+        <div class="work-head">
+          <h2 id="selected-title">Selected <em class="ink">work</em><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M30 0v60M0 30h60M9 9l42 42M9 51 51 9" stroke="currentColor" stroke-width="10"/></svg></h2>
+          <div class="slide-controls">
+            <a href="#work" aria-label="Previous project, Indexra"><svg><use href="#arrow"/></svg></a>
+            <a href="#code" aria-label="Next project, Code-It-Up"><svg><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="gallery">
+          <div class="reel">
+            <article class="indexra" aria-labelledby="indexra-title">
+              <div class="poster">
+                <div class="pattern" aria-hidden="true"></div>
+                <div class="model" aria-hidden="true">
+                  <div class="hardware">
+                    <img src="/computer.webp" alt="" draggable="false" width="1254" height="1254">
+                    <div class="display search">
+                      <div class="screen-logo">INDEXRA</div>
+                      <div class="query"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="3" fill="none"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><span>binary search</span><i></i></div>
+                      <div class="results">
+                        <div><b>01</b> binary_search.cpp</div>
+                        <div><b>02</b> algorithms.md</div>
+                        <div><b>03</b> search_tree.cpp</div>
+                      </div>
+                    </div>
+                  </div>
+                  <svg class="shine"><use href="#spark"/></svg><svg class="shine"><use href="#spark"/></svg>
+                </div>
+                <div class="story">
+                  <h3 id="indexra-title">Indexra</h3>
+                  <p>A C++ search engine that suggests words as you type and ranks matching documents in <strong class="brush">microseconds</strong>.</p>
+                  <ul class="tech" aria-label="Technologies"><li>C++23</li><li>STL</li><li>TF-IDF</li><li>Trie</li></ul>
+                  <div class="links"><a class="pill" href="https://github.com/Master-Bruce-Wayne/Indexra">View source <svg><use href="#arrow"/></svg></a></div>
+                </div>
+              </div>
+            </article>
+            <article class="contest" aria-labelledby="code-title">
+              <div class="poster">
+                <div class="pattern" aria-hidden="true"></div>
+                <div class="model" aria-hidden="true">
+                  <div class="hardware">
+                    <img src="/arcade.webp" alt="" draggable="false" width="1176" height="1254">
+                    <div class="display score">
+                      <div class="screen-logo">CODE-IT-UP</div>
+                      <div class="scores">
+                        <div><b>01</b> MEW_79 <em>950</em></div>
+                        <div><b>02</b> BYTE <em>820</em></div>
+                        <div><b>03</b> ACE <em>760</em></div>
+                      </div>
+                      <div class="verdict">ACCEPTED</div>
+                    </div>
+                  </div>
+                  <svg class="shine"><use href="#spark"/></svg><svg class="shine"><use href="#spark"/></svg>
+                </div>
+                <div class="story">
+                  <h3 id="code-title">Code-It-Up</h3>
+                  <p>A programming arena for <strong class="brush">50+ concurrent users</strong>. An isolated judge runs submissions while the leaderboard updates live.</p>
+                  <ul class="tech" aria-label="Technologies"><li>React</li><li>Node.js</li><li>Redis</li><li>BullMQ</li></ul>
+                  <div class="links"><a class="pill" href="https://code-it-up-lake.vercel.app/">Live site <svg><use href="#arrow"/></svg></a><a href="https://github.com/Master-Bruce-Wayne/Code-It-Up">View source <svg><use href="#arrow"/></svg></a></div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="work-foot">
+          <div class="position" aria-hidden="true"><span>01</span><div><i></i></div><span>02</span></div>
+          <a href="#about">About me <svg><use href="#arrow"/></svg></a>
+        </div>
+      </section>
+      <div class="clouds" aria-hidden="true"></div>
+      </div>
+    </div>
+    <section id="about" aria-label="About me">
+      <div class="profile">
+        <div class="portrait" aria-hidden="true">
+          <div class="planet"></div>
+          <svg class="saturn" viewBox="0 0 600 600">
+            <ellipse cx="300" cy="300" rx="333" ry="98" transform="rotate(-28 300 300)"/>
+            <ellipse cx="300" cy="300" rx="328" ry="80" transform="rotate(-28 300 300)"/>
+            <circle cx="27" cy="459" r="10"/>
+            <circle cx="564" cy="134" r="7"/>
+          </svg>
+          <div class="coder"><img src="/mascot.webp" alt="" width="1254" height="1254" loading="lazy"></div>
+          <svg class="hello-lines" viewBox="0 0 90 76"><path d="M27 70 6 66M43 47 12 24M70 30 65 6"/></svg>
+          <svg class="twinkle"><use href="#spark"/></svg><svg class="twinkle"><use href="#spark"/></svg><svg class="twinkle"><use href="#spark"/></svg>
+        </div>
+        <div class="bio">
+          <h2>Hey, I’m <span class="ink">Sujal<svg viewBox="0 0 300 41" preserveAspectRatio="none" aria-hidden="true"><path d="M7 33Q134 -3 293 12Q193 14 67 35"/></svg></span><b>.</b></h2>
+          <p>I study electronics and communication engineering at <strong class="brush">NIT Durgapur</strong>. I use ideas from programming contests to build faster software.</p>
+          <p>Take <a class="index-link" href="#work">Indexra</a>. It keeps the best matches in a heap, so it can rank search results without sorting every document.</p>
+          <div class="ratings">
+            <h3>Peak ratings</h3>
+            <div class="profiles">
+              <a href="https://codeforces.com/profile/Bruce_Wayne_07"><strong>1421</strong><span>Codeforces <svg><use href="#arrow"/></svg></span></a>
+              <a href="https://www.codechef.com/users/mew_79"><strong>1650</strong><span>CodeChef <svg><use href="#arrow"/></svg></span></a>
+              <a href="https://atcoder.jp/users/mew_79"><strong>899</strong><span>AtCoder <svg><use href="#arrow"/></svg></span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="skills">
+        <ul aria-label="Languages and tools">
+          <li>C++</li><li>TypeScript</li><li>React</li><li>Node.js</li><li>Redis</li><li>Python</li><li>Docker</li><li>SQL</li><li>JavaScript</li><li>Express</li><li>AWS</li><li>Django</li><li>Java</li><li>Postman</li><li>C</li>
+        </ul>
+      </div>
+    </section>
+    <section id="milestones" aria-labelledby="milestones-heading">
+      <div class="night" aria-hidden="true"></div>
+      <div class="history">
+        <h2 id="milestones-heading">Achievements<svg aria-hidden="true" class="rays" viewBox="0 0 80 80"><path d="M6 42 18 7M32 49 62 20M42 70 74 62"/></svg>
+          <svg aria-hidden="true" class="swoop" viewBox="0 0 600 42" preserveAspectRatio="none"><path d="M6 28Q304 -6 593 19Q452 18 336 36" pathLength="1"/></svg>
+        </h2>
+        <div class="trail">
+          <div class="rail-line" aria-hidden="true"><i></i></div>
+          <section class="year">
+            <h3>2024</h3>
+            <ol>
+              <li>
+                <time datetime="2024-08">August</time>
+                <h4>NIT Durgapur</h4>
+                <p>I started my B.Tech in Electronics and Communication Engineering. I’m in the class of 2028 with a CGPA of <strong>8.69/10</strong>.</p>
+              </li>
+            </ol>
+          </section>
+          <section class="year">
+            <h3>2025</h3>
+            <ol>
+              <li>
+                <h4>ICPC prelims</h4>
+                <p>My team ranked <strong>342nd globally</strong> and third among teams from NIT Durgapur.</p>
+              </li>
+              <li>
+                <time datetime="2025-11">November – Present</time>
+                <h4>RECursion</h4>
+                <p>As a senior coordinator at our programming club, I’ve mentored <strong>100+ first-year students</strong>. I also wrote Problem F for RECode 33.0 and helped run the contest.</p>
+              </li>
+              <li>
+                <time datetime="2025-12">December</time>
+                <h4>CodeChef Starters 219</h4>
+                <p>I finished <strong>101st globally</strong> in Division 2. More than 30,500 people took part in the contest.</p>
+                <a href="https://www.codechef.com/users/mew_79">CodeChef profile <svg><use href="#arrow"/></svg></a>
+              </li>
+            </ol>
+          </section>
+          <section class="year">
+            <h3>2026</h3>
+            <ol>
+              <li>
+                <time datetime="2026-05">May – July</time>
+                <h4>GirlScript Summer of Code</h4>
+                <p>I contributed tests, fixes and features to Commitpulse and Sahidawa. With <strong>8+ pull requests merged</strong>, I ranked in the <strong>top 1,500</strong> of 43,000+ participants.</p>
+                <a href="https://gssoc.girlscript.org/profile/7df320fa-7129-4851-8854-5b78fc1aea39">Contributor profile <svg><use href="#arrow"/></svg></a>
+              </li>
+              <li>
+                <h4>ICPC Amritapuri</h4>
+                <p>I was selected as an <strong>official campus ambassador</strong> to represent NIT Durgapur and promote competitive programming on campus.</p>
+              </li>
+            </ol>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="sky"></div>
+    <h2>Let’s <em class="ink">talk</em><span>.</span></h2>
+    <div class="email"><a href="mailto:agarwalsujal79@gmail.com">agarwalsujal79@gmail.com <svg><use href="#arrow"/></svg></a>
+      <button aria-label="Copy email address" title="Copy email address"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2"/></svg></button><span role="status"></span>
+    </div>
+    <div class="bottom">
+      <div class="links"><a href="https://github.com/Master-Bruce-Wayne">GitHub <svg><use href="#arrow"/></svg></a><a href="https://linkedin.com/in/agarwal-sujal">LinkedIn <svg><use href="#arrow"/></svg></a><a href="https://leetcode.com/u/mew_79/">LeetCode <svg><use href="#arrow"/></svg></a></div>
+      <a href="#home" aria-label="Back to top">Back to top <svg><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
+</body>
 </html>
+
+
+

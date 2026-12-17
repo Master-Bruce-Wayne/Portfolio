@@ -1,0 +1,138 @@
+/* A single axis runs through all three years. */
+#milestones {
+  --night:#0a1024;
+  background:radial-gradient(ellipse at 0% 25%,#16285b,transparent 52%),
+             radial-gradient(ellipse at 95% 79%,#131f4a,transparent 53%),var(--night);
+  position:relative;
+  isolation:isolate;
+  color:#f8faff;
+}
+.night {position:absolute;inset:0;overflow:hidden;z-index:-1;pointer-events:none}
+.night svg {position:absolute;width:100%;height:100%;inset:0}
+.history {
+  width:min(76vw,1550px);
+  margin:auto;
+  padding:clamp(80px,7vw,155px) 0 clamp(92px,10vw,200px);
+}
+#milestones-heading {
+  position:relative;
+  width:max-content;
+  font-size:clamp(66px,8vw,154px);
+  margin:0 auto .98em;
+  letter-spacing:-.012em;
+}
+#milestones-heading svg {
+  position:absolute;
+  fill:none;
+  stroke-width:8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  overflow:visible;
+}
+.rays {width:.61em;right:-.56em;top:-.24em;stroke:var(--lemon)}
+.swoop {width:57%;height:.28em;right:-2%;bottom:-.26em;stroke:#ff702e;stroke-dasharray:1}
+.trail {
+  --axis:31%;
+  --space:clamp(36px,4.6vw,90px);
+  --rhythm:clamp(50px,4.2vw,84px);
+  position:relative;
+}
+.rail-line {
+  position:absolute;
+  left:var(--axis);translate:-50% 0;
+  width:2px;
+  background:#516697;
+}
+.rail-line i {
+  display:block;
+  height:100%;
+  transform-origin:top;
+  background:#ff813d;
+}
+.year {
+  display:grid;
+  grid-template-columns:var(--axis) 1fr;
+  align-items:start;
+}
+.year+.year {margin-top:var(--rhythm)}
+.year h3 {
+  font:400 clamp(57px,7.15vw,138px)/1 Anton,sans-serif;
+  padding-right:var(--space);
+  position:sticky;
+  top:11svh;
+  text-align:right;
+  color:#95baff;
+  letter-spacing:-.012em;
+  transition:color .4s;
+}
+.year:has(.current) h3 {color:#ff8543}
+.year ol {list-style:none;margin:0;padding:0;min-width:0}
+.trail li {position:relative;padding-left:var(--space)}
+.trail li+li {margin-top:var(--rhythm)}
+.trail li:before,.trail li:after {
+  content:'';
+  position:absolute;
+  left:0;top:clamp(16px,1.55vw,32px);
+  translate:-50% -50%;
+  width:clamp(28px,2.35vw,48px);
+  aspect-ratio:1;
+}
+.trail li:before {
+  border-radius:50%;
+  background:var(--night);
+  border:2px solid #ff8543;
+  transition:background .28s,box-shadow .28s,border-color .28s;
+}
+.trail li:after {
+  clip-path:polygon(50% 15%,61% 39%,85% 50%,61% 61%,50% 85%,39% 61%,15% 50%,39% 39%);
+  background:#ff8543;
+  transition:rotate .5s,background .25s;
+}
+.trail.moving li:not(.reached):before {border-color:#6885ba}
+.trail.moving li:not(.reached):after {background:#a4bfe9}
+.trail li.current:before {background:#ff702e;box-shadow:0 0 0 7px #ff742e29}
+.trail li.current:after {background:var(--night);rotate:180deg}
+.trail li time {
+  display:block;
+  color:#a7c5ff;
+  font-size:clamp(15px,1.23vw,24px);
+  line-height:1.5;
+  font-weight:680;
+  margin:0 0 .42em;
+}
+.trail li h4 {
+  font-size:clamp(34px,3.15vw,64px);
+  letter-spacing:-.04em;
+  line-height:1.08;
+  margin:0 0 .32em;
+  font-weight:800;
+  text-wrap:balance;
+}
+.trail li p {
+  font-size:clamp(17px,1.44vw,29px);
+  font-weight:480;
+  max-width:51ch;
+  line-height:1.52;
+  letter-spacing:-.01em;
+  color:#d3dcef;
+  text-wrap:pretty;
+}
+.trail strong {color:#ffdb67;font-weight:780}
+.trail a {margin-top:.9em;font-size:clamp(15px,1.17vw,22px);padding-bottom:.2em;border-bottom:1px solid #7184a6}
+.trail a:hover {color:#ffc07c;border-color:currentColor}
+@media (max-width:1000px) {
+  .history {width:85vw}
+}
+@media (max-width:720px) {
+  .history {width:87vw}
+  #milestones-heading {font-size:11.65vw;margin-bottom:1.26em}
+  .trail {--axis:12px;--space:32px;--rhythm:36px}
+  .year {display:block;padding-left:var(--axis)}
+  .year h3 {position:static;text-align:left;padding:0 0 22px var(--space);font-size:50px}
+  .year+.year {margin-top:54px}
+  .trail li:before,.trail li:after {width:21px;top:13px}
+  .trail li.current:before {box-shadow:0 0 0 5px #ff742e29}
+  .trail li h4 {font-size:clamp(27px,6.5vw,38px)}
+  .trail li p {font-size:clamp(16px,3.5vw,20px)}
+  .trail li time {font-size:14px}
+}
